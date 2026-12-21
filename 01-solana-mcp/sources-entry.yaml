@@ -1,0 +1,4 @@
+﻿# Add to ingestion/sources.yaml in solana-foundation/solana-mcp (if not already present)
+- name: raydium
+  url: https://docs.raydium.io/llms.txt
+  description: Raydium Protocol documentation covering LaunchLab bonding curves, CPMM, CLMM, AMM pools, and @raydium-io/raydium-sdk-v2.

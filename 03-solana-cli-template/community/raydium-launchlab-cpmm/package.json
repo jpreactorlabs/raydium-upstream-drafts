@@ -1,0 +1,24 @@
+﻿{
+  "name": "raydium-launchlab-cpmm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Launch tokens on Solana with Raydium LaunchLab bonding curves and automatic CPMM pool graduation (with Token-2022 support).",
+  "keywords": ["solana", "raydium", "launchlab", "cpmm", "bonding-curve", "token-2022", "defi"],
+  "scripts": {
+    "launch:curve": "tsx src/launchlab.ts",
+    "launch:cpmm": "tsx src/cpmm-token2022.ts"
+  },
+  "dependencies": {
+    "@raydium-io/raydium-sdk-v2": "latest",
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.98.0",
+    "bn.js": "^5.2.1",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
